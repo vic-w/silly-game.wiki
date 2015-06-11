@@ -1,0 +1,1 @@
+[首页](https://github.com/vic-w/silly-game/wiki)
